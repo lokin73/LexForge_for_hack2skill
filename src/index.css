@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-beige text-charcoal;
+    font-family: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+  h1, h2, h3 {
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-powder/40 border border-neutral-300 rounded-lg p-5 md:p-6;
+  }
+  .panel-title {
+    @apply text-lg font-semibold text-charcoal mb-2;
+  }
+  .subheading {
+    @apply text-sm font-semibold text-charcoal;
+  }
+  .label {
+    @apply text-xs font-semibold tracking-wide text-charcoal/80;
+  }
+  .input {
+    @apply w-full bg-white border border-neutral-400 rounded px-3 py-2 text-sm text-charcoal
+      placeholder:text-charcoal/40 focus:outline-none focus:ring-2 focus:ring-charcoal/30
+      focus:border-charcoal transition-colors duration-150;
+  }
+  .btn-primary {
+    @apply bg-accent text-white text-sm font-semibold px-4 py-2 rounded
+      hover:bg-accent-dark focus:outline-none focus:ring-2 focus:ring-accent/50
+      disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150;
+  }
+  .btn-secondary {
+    @apply bg-white text-charcoal border border-charcoal/40 text-sm font-semibold px-4 py-2 rounded
+      hover:bg-powder focus:outline-none focus:ring-2 focus:ring-charcoal/30
+      disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150;
+  }
+  .btn-danger-ghost {
+    @apply text-accent border border-accent/50 text-xs font-semibold px-2.5 py-1 rounded
+      hover:bg-accent hover:text-white transition-colors duration-150;
+  }
+  .empty-state {
+    @apply text-sm text-charcoal/70 border border-dashed border-neutral-400 rounded p-4 bg-white/40;
+  }
+  .demo-banner {
+    @apply bg-accent text-white text-xs font-bold tracking-wide px-3 py-2 rounded;
+  }
+}
